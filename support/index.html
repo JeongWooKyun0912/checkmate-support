@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CheckMate 고객지원</title>
+<title>CheckMate 개인정보처리방침 및 고객지원</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
@@ -46,9 +46,122 @@ footer{
 }
 a{color:#E8622A;text-decoration:none}
 a:hover{text-decoration:underline}
+
+h1{font-size:26px;margin:32px 0 16px} table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;margin:16px 0;font-size:13px} td,th{padding:10px;border:1px solid #ddd;min-width:100px} th{background:#eee}
 </style>
 </head>
 <body>
+<section aria-label="CheckMate 개인정보처리방침">
+  <div class="container" style="max-width:800px">
+    <h1>개인정보처리방침</h1>
+    <p><strong>적용 서비스: SOOFT Studio의 CheckMate (Android 및 iOS)</strong></p>
+    <p class="legal-updated">시행일: 2026년 5월 1일 | 최종 수정: 2026년 10월 5일</p>
+
+    <p>SOOFT Studio(이하 "회사")는 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고, 이와 관련한 고충을 신속하게 처리하기 위하여 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
+
+    <h2>1. 수집하는 개인정보 항목</h2>
+    <table class="legal-table">
+      <tr><th>구분</th><th>수집 항목</th><th>수집 목적</th></tr>
+      <tr><td>회원가입(필수)</td><td>이메일 주소, 계정 식별자(Firebase Auth UID), 이메일 가입 시 비밀번호(Firebase Authentication에서 처리)</td><td>계정 생성 및 서비스 제공</td></tr>
+      <tr><td>소셜 로그인</td><td>Apple 또는 Google 계정 식별자, 표시 이름, 제공되는 경우 프로필 사진 주소</td><td>간편 로그인</td></tr>
+      <tr><td>서비스 이용</td><td>할 일 제목·메모·일정·완료 기록, 카테고리, 공유 목록, 사용자가 첨부한 사진, AI 입력·생성 결과·사용 기록</td><td>핵심 기능 제공</td></tr>
+      <tr><td>결제</td><td>Apple 거래 ID 또는 Google Play 구매 정보(상품 ID, 구매 토큰, 구매·구독 상태)</td><td>구독 관리 및 검증</td></tr>
+      <tr><td>위치 기능(선택)</td><td>현재 위치, 사용자가 지정한 장소의 위도·경도·반경, 위치 알림 설정</td><td>장소 선택, 위치 기반 할 일 알림 및 추천</td></tr>
+      <tr><td>음성·캘린더 기능(선택)</td><td>음성 입력과 인식된 텍스트, 캘린더 식별자, 내보낸 할 일의 제목·일정</td><td>음성으로 할 일 입력, 기기 캘린더에 일정 추가·수정·삭제</td></tr>
+      <tr><td>광고</td><td>Android 광고 ID 또는 iOS IDFA(사용 가능한 경우), IP 주소, 기기·앱 정보, 광고 노출·클릭·진단 정보</td><td>광고 제공, 성과 측정, 부정 사용 방지</td></tr>
+      <tr><td>자동 수집</td><td>기기 정보, OS 버전, 앱 버전, 오류 로그</td><td>서비스 개선 및 오류 대응</td></tr>
+    </table>
+
+    <h2>2. Apple 건강 데이터 처리(CheckMate)</h2>
+    <ul>
+      <li>이용자가 직접 Apple 건강 연결을 선택한 경우에만 운동 종류, 운동 일시·시간, 활동 에너지 및 운동 거리를 읽습니다.</li>
+      <li>건강 데이터는 계획한 운동과 실제 운동 비교, 최근 7일 운동 통계 및 사용자 본인을 위한 루틴 분석에만 사용합니다.</li>
+      <li>Apple 건강에서 읽은 원본 데이터와 이를 통해 계산한 건강·운동 분석 정보는 이용자의 기기 안에서만 처리하며 Firebase, Anthropic, 광고 사업자 또는 회사 서버로 전송하거나 저장하지 않습니다.</li>
+      <li>건강 데이터는 광고, 마케팅, 이용자 추적 또는 데이터 판매에 사용하지 않습니다.</li>
+      <li>이용자는 iOS의 건강 앱 또는 설정에서 언제든 항목별 접근 권한을 변경하거나 철회할 수 있습니다.</li>
+    </ul>
+
+    <p>현재 Android 배포 버전에서는 Health Connect 연결 기능을 제공하지 않으며 Health Connect 데이터를 읽거나 쓰지 않습니다.</p>
+
+    <h2>위치 정보 및 선택 권한(CheckMate)</h2>
+    <ul>
+      <li><strong>백그라운드 위치:</strong> CheckMate는 위치 알림을 설정하고 필요한 위치 권한을 허용한 경우, 앱이 닫혀 있거나 사용 중이 아닐 때에도 지정한 장소의 진입·이탈을 감지하여 할 일 알림을 제공하기 위해 위치 정보에 접근합니다. Android에서는 Google Play 서비스의 지오펜싱 기능을 이용합니다.</li>
+      <li>알림 장소의 좌표·반경·설정은 기기와 Firebase에 저장되어 동기화됩니다. 위치 알림을 끄거나 기기 설정에서 위치 권한을 철회하면 해당 위치 기능의 이용을 중단할 수 있습니다. 저장된 장소는 앱에서 삭제할 수 있습니다.</li>
+      <li>위치 알림을 위해 사용하는 정밀 위치를 광고 제공 목적으로 전달하지 않습니다. 광고 SDK가 IP 주소로 대략적인 위치를 추정하는 처리는 아래 광고 항목에 별도로 설명합니다.</li>
+      <li><strong>마이크:</strong> 음성 입력을 직접 실행하고 권한을 허용한 경우 음성을 텍스트로 변환합니다. 운영체제의 음성 인식 제공자(예: Google 또는 Apple)가 음성을 처리하며 기기 설정과 제공자에 따라 서버에서 처리될 수 있습니다. 인식 결과로 저장한 할 일과 AI에 제출한 텍스트에는 일반 할 일·AI 데이터 처리 방침이 적용됩니다.</li>
+      <li><strong>캘린더·사진:</strong> 캘린더 연동을 선택하면 기기 캘린더를 확인하고 할 일 일정을 추가·수정·삭제합니다. 선택한 사진을 할 일에 첨부하면 Firebase Storage에 저장합니다. 권한을 거부하더라도 해당 선택 기능 이외의 기능은 이용할 수 있습니다.</li>
+    </ul>
+
+    <h2>3. 개인정보의 이용 목적</h2>
+    <ul>
+      <li>서비스 제공: 할 일 관리, AI 분석, 위치 알림, Daily Wrap, Morning Brief 등 핵심 기능 제공</li>
+      <li>계정 관리: 회원 식별, 로그인, 구독 상태 확인</li>
+      <li>서비스 개선: 사용 패턴 분석, 오류 추적, 기능 개선</li>
+      <li>고객 지원: 문의 대응, 공지사항 전달</li>
+    </ul>
+
+    <h2>4. 개인정보의 보유 및 이용 기간</h2>
+    <ul>
+      <li>계정과 개인 할 일·첨부 사진·위치 설정·AI 기록은 서비스 제공에 필요한 동안 보관하며, 계정 및 데이터 삭제 요청 시 아래 예외를 제외하고 삭제합니다.</li>
+      <li>공유 목록은 다른 참여자의 이용을 위해 남을 수 있으며 탈퇴자의 참여 정보는 정리합니다. 다른 참여자에게 이미 공유된 내용이나 외부 캘린더에 내보낸 일정은 해당 목록·캘린더에서도 관리할 수 있습니다.</li>
+      <li>관련 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관합니다.</li>
+      <li>계약·결제 관련 기록은 관련 법령상 보존 의무가 적용되는 경우 5년간 보관합니다. 거래 검증·환불·중복 지급 방지를 위한 처리 이력은 해당 목적에 필요한 기간 동안 별도로 보관하며 일반 서비스 제공 목적으로 사용하지 않습니다.</li>
+    </ul>
+
+    <h2>5. 개인정보의 제3자 제공</h2>
+    <p>회사는 이용자의 개인정보를 원칙적으로 제3자에게 제공하지 않습니다. 다만, 다음의 경우에는 예외로 합니다.</p>
+    <ul>
+      <li>공유 목록에 참여하는 경우 표시 이름, 목록과 할 일 내용 및 완료 정보가 같은 목록 참여자에게 공개됩니다.</li>
+      <li>이용자가 사전에 동의한 경우</li>
+      <li>법령에 의해 요구되는 경우</li>
+    </ul>
+
+    <h2>6. 서비스 제공업체 및 데이터 처리</h2>
+    <table class="legal-table">
+      <tr><th>수탁 업체</th><th>위탁 업무</th></tr>
+      <tr><td>Google LLC (Firebase)</td><td>계정 인증, 할 일·사진·설정·AI 결과 저장 및 동기화, 서버 함수, 분석·오류 대응</td></tr>
+      <tr><td>Apple Inc.</td><td>iOS 로그인·인앱 결제·알림, 기기에서 선택한 음성 인식 서비스</td></tr>
+      <tr><td>Google LLC (Google Play 및 기기 서비스)</td><td>Android 로그인·인앱 결제, 지오펜싱, 기기에서 선택한 음성 인식 서비스</td></tr>
+      <tr><td>Anthropic</td><td>AI 응답 생성: 입력한 문장, 분석에 필요한 할 일·메모·일정·완료 정보 등 요청별 맥락을 Firebase 서버 함수를 통해 전송</td></tr>
+      <tr><td>Google AdMob</td><td>광고 제공·측정·부정 사용 방지: 광고 식별자, IP 주소, 앱·기기 정보, 광고 상호작용·진단 정보 처리</td></tr>
+    </table>
+
+    <p>AI에 보내는 자유 입력이나 할 일 내용에 개인정보가 포함될 수 있으며, 모든 입력이 자동으로 익명화되는 것은 아닙니다. AI 기능에 불필요한 민감정보를 입력하지 마세요. Apple 건강에서 읽은 데이터는 위 건강 데이터 항목에 따라 기기 안에서만 처리합니다.</p>
+    <p>서비스 제공업체의 처리·보관은 각 서비스의 계약 및 정책도 적용됩니다. <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic 개인정보처리방침</a>에서 자세한 내용을 확인할 수 있습니다.</p>
+
+    <h2 id="privacy-delete-account">7. 이용자의 권리 및 계정·데이터 삭제 요청</h2>
+    <ul>
+      <li>개인정보 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다.</li>
+      <li>앱에서 <strong>설정 → 회원탈퇴</strong>로 계정 삭제를 시작할 수 있습니다.</li>
+      <li>앱을 설치하거나 로그인하지 않고도 <a href="mailto:kopome@gmail.com?subject=CheckMate%20계정%20및%20데이터%20삭제%20요청">kopome@gmail.com으로 CheckMate 계정 및 데이터 삭제 요청</a>을 보낼 수 있습니다. 가입 이메일과 요청 범위를 알려 주세요. 비밀번호나 결제 수단 번호는 보내지 마세요.</li>
+      <li>본인 확인 후 계정 정보와 관련 개인 할 일·첨부 사진·위치 설정·AI 기록의 삭제를 처리합니다. 앱에서 탈퇴한 뒤 남아 있는 데이터의 삭제나 일부 데이터만 삭제하는 요청도 같은 이메일로 접수합니다. 법령상 보존 기록 및 공유 데이터의 처리 범위는 위 보유 기간 항목과 같습니다.</li>
+      <li>구독 해지는 계정 삭제와 별개입니다. Google Play 또는 App Store의 구독 관리에서 해지할 수 있습니다.</li>
+    </ul>
+
+    <h2>8. 개인정보의 파기</h2>
+    <p>보유 기간이 경과하거나 처리 목적이 달성된 경우, 해당 개인정보를 지체 없이 파기합니다. 전자적 파일은 복구 불가능한 방법으로 삭제하며, 종이 문서는 분쇄 또는 소각합니다.</p>
+
+    <h2>9. 개인정보의 안전성 확보 조치</h2>
+    <ul>
+      <li>데이터 전송 시 TLS 암호화 적용</li>
+      <li>Firebase Security Rules를 통한 접근 제어</li>
+      <li>관리자 접근 권한 최소화</li>
+    </ul>
+
+    <h2>10. 쿠키 및 자동 수집 장치</h2>
+    <p>CheckMate의 광고에는 Google AdMob SDK가 사용됩니다. Android 광고 ID 및 iOS IDFA는 운영체제 설정과 필요한 동의에 따라 처리되며, IP 주소에서 추정한 대략적인 위치와 광고 노출·클릭·진단 정보도 광고 제공·측정·부정 사용 방지에 사용될 수 있습니다. Android의 개인정보 보호/광고 설정 또는 iOS의 추적 설정에서 광고 식별자 사용을 관리할 수 있습니다. 식별자를 제한해도 광고 제공에 필요한 일부 기기·네트워크 정보가 처리될 수 있습니다.</p>
+
+    <h2>11. 개인정보 보호 책임자</h2>
+    <ul>
+      <li>책임자: SOOFT Studio 대표</li>
+      <li>이메일: kopome@gmail.com</li>
+    </ul>
+
+    <h2>12. 방침 변경</h2>
+    <p>본 방침이 변경될 경우, 앱 내 공지 또는 이메일을 통해 사전 고지합니다.</p>
+  </div>
+</section>
+
 
 <header>
   <div class="app-name">Check<span>Mate</span> <span style="font-size:15px;font-weight:400;color:#555">고객지원</span></div>
@@ -67,7 +180,7 @@ a:hover{text-decoration:underline}
 
 <div class="faq-item">
   <div class="q">Q. 위치 알림이 작동하지 않아요.</div>
-  <div class="a">A. 위치 권한이 "항상 허용"으로 설정되어 있는지 확인해 주세요. iPhone 설정 &gt; CheckMate &gt; 위치 &gt; 항상 허용을 선택해 주세요. 지오펜싱 알림은 백그라운드에서도 위치를 감지해야 하므로 "항상 허용"이 필요합니다.</div>
+  <div class="a">A. 위치 권한이 "항상 허용"으로 설정되어 있는지 확인해 주세요. Android는 설정 &gt; 앱 &gt; CheckMate &gt; 권한 &gt; 위치에서, iPhone은 설정 &gt; CheckMate &gt; 위치에서 항상 허용을 선택해 주세요. 지오펜싱 알림은 백그라운드에서도 위치를 감지해야 하므로 "항상 허용"이 필요합니다.</div>
 </div>
 
 <div class="faq-item">
@@ -100,7 +213,7 @@ a:hover{text-decoration:underline}
       <li>AI 사용 기록 및 리포트</li>
       <li>위치 알림 설정</li>
     </ul>
-    계정 삭제 시 위 데이터는 <strong>즉시 영구 삭제</strong>되며 복구할 수 없습니다. 활성 구독이 있는 경우, 계정 삭제 전 기기 설정에서 구독을 먼저 해지해 주세요.
+    계정 및 데이터 삭제 요청은 본인 확인 후 처리합니다. 앱에서 탈퇴한 뒤 남아 있는 데이터도 아래 이메일로 삭제를 요청할 수 있습니다. 법령상 보존해야 하는 결제 기록과 다른 참여자의 공유 데이터는 위 개인정보처리방침에 따른 예외가 적용됩니다. 활성 구독이 있는 경우, 계정 삭제 전 기기 설정에서 구독을 먼저 해지해 주세요.
     <br><br>
     앱에서 직접 삭제가 어려운 경우 <a href="mailto:kopome@gmail.com">kopome@gmail.com</a>으로 요청해 주세요.
   </div>
@@ -118,13 +231,14 @@ a:hover{text-decoration:underline}
 
 <h2>지원 기기</h2>
 <ul>
+  <li>Android 9 이상이 설치된 Android 기기</li>
   <li>iOS 17.0 이상이 설치된 iPhone</li>
 </ul>
 
 <h2>관련 링크</h2>
 <ul>
-  <li><a href="../">개인정보처리방침</a></li>
-  <li><a href="../terms">이용약관</a></li>
+  <li><a href="https://devsooft.com/privacy">개인정보처리방침</a></li>
+  <li><a href="https://jeongwookyun0912.github.io/checkmate-support/terms/">이용약관</a></li>
 </ul>
 
 <footer>
